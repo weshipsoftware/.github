@@ -1,7 +1,7 @@
-We Ship Software is a new service by Richard Rissanen and Jarrod Taylor focused on one thing: shipping software.
+We Ship Software is a small-batch internet studio run by Jarrod Taylor & Richard Rissanen focused on one thing: shipping software.
 
-We've spent years working in the tech industry, iterating on product direction, project management, UX design, engineering, testing, marketing, and monetizing.
+Hiring means sifting through a flood of applicants followed by weeks of interviewing to maybe find the right fit. A string of freelancers leads to inconsistent work and more time managing than making progress.
 
-We’ve been lucky to work with some very talented people over the years at all kinds of agencies, startups, local shops, and big tech companies.
+You need capable pros who understand the problem and own the effort.
 
-And we’ve built some great digital products and services that thousands of businesses and millions of consumers all around the world use every day.
+We help independent, product-led businesses build the right thing, recover work that’s gone off track, and make sound technical decisions without hiring a full team or handing the work to strangers.
